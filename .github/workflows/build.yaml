@@ -22,7 +22,7 @@ jobs:
       - name: Compile, build and push
         run: |
           
-          mvnw package 
+          mvn package 
           docker build --tag ghcr.io/lutzm1/petclinicbpxp:latest -f Dockerfile .
           docker login ghcr.io --username lutzm1 --password $GITHUB_ACCESSTOKEN
           docker push ghcr.io/lutzm1/petclinicbpxp:latest
