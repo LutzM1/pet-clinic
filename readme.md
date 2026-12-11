@@ -6,7 +6,7 @@ Für den Workshop an Hochschulen, nutzen wir ein frei verfügbares Repository vo
 
 This is a fork of the [Spring Pet Clinic](https://github.com/spring-projects/spring-petclinic) which uses Red Hat's GitHub Actions to build an application image and deploy it to OpenShift as an example CI/CD workflow.
 
-A Dockerfile and Helm Chart have been added to make this a cloud-ready version of the petclinic.
+A Dockerfile and Helm Chart have been added to make this a cloud-ready version of the p etclinic.
 
 [This workflow](./.github/workflows/petclinic-sample.yml) uses the following Red Hat Actions:
 
